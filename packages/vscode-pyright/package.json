@@ -1590,7 +1590,7 @@
     "devDependencies": {
         "@types/node": "^22.10.5",
         "@types/vscode": "^1.90.0",
-        "@vscode/vsce": "^2.32.0",
+        "@vscode/vsce": "^3.9.2",
         "copy-webpack-plugin": "^11.0.0",
         "esbuild-loader": "^3.2.0",
         "shx": "^0.3.4",
